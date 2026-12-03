@@ -1,0 +1,1 @@
+# aoc2026-sidequest1-writeup.md
